@@ -1,0 +1,19 @@
+Array
+(
+    [id] => 99
+    [full_name] => Francis Dave Laparan
+    [department] => dd
+    [purpose] => dd
+    [room_type] => ROOM E, ROOM C
+    [event_name] => ddd
+    [doe] => 2025-03-01
+    [toe] => 13:47:00
+    [end_of_event] => 03:50:00
+    [nop] => 20
+    [vsetup] => fff
+    [email] => erllaparan07@gmail.com
+    [contact] => 09129098657
+    [remarks] => fff
+    [miscellaneous] => Rectangular Table, Basic Sound System
+    [banquet_type] => THEATER TYPE
+)
